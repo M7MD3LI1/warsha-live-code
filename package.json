@@ -1,0 +1,15 @@
+{
+  "author": "Muhammad Ali",
+  "description": "Collaborative code room with presence, optimistic-concurrency document sync over SSE, snapshots and a hand-written syntax highlighter. Node.js standard library only.",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "server.js",
+  "name": "warsha-live-code",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "version": "1.0.0"
+}
